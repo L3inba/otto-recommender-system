@@ -83,11 +83,6 @@ Progression : **+0.071** de la V1 à la V3.
 
 ![Scores Kaggle](images/03_scores_kaggle.png)
 
-## 6. Limites et perspectives
-
-- La matrice de co-visitation n'utilise que 2M sessions de train (contrainte de mémoire).
-- Les poids (`W`, `NB`) sont réglés à la main.
-- Pistes d'amélioration : plus de sessions, une co-visitation spécifique aux carts et aux orders, un reranking LightGBM (génération de candidats puis modèle de classement).
 
 ## 7. Structure du dépôt
 
