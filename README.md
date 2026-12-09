@@ -1,9 +1,9 @@
 # OTTO – Multi-Objective Recommender System
 
+Compétition Kaggle : [OTTO – Multi-Objective Recommender System](https://www.kaggle.com/competitions/otto-recommender-system)
+
 ![Graphical abstract](images/graphical_abstract.png)
 
-
-Compétition Kaggle : [OTTO – Multi-Objective Recommender System](https://www.kaggle.com/competitions/otto-recommender-system)
 
 ## 1. Objectif
 
