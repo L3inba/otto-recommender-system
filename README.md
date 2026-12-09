@@ -1,6 +1,6 @@
 # OTTO – Multi-Objective Recommender System
 
-![Graphical abstract](images/Graphical abstract .png)
+![Graphical abstract](images/graphical_abstract.png)
 
 Projet réalisé dans le cadre du Master Big Data et Systèmes Intelligents (BDSI), FSDM – USMBA, Fès.
 
