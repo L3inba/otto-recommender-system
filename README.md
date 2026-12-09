@@ -2,7 +2,6 @@
 
 ![Graphical abstract](images/graphical_abstract.png)
 
-Projet réalisé dans le cadre du Master Big Data et Systèmes Intelligents (BDSI), FSDM – USMBA, Fès.
 
 Compétition Kaggle : [OTTO – Multi-Objective Recommender System](https://www.kaggle.com/competitions/otto-recommender-system)
 
