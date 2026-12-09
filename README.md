@@ -1,7 +1,5 @@
 # OTTO – Multi-Objective Recommender System
 
-![Graphical abstract](images/graphical_abstract.png)
-
 Projet réalisé dans le cadre du Master Big Data et Systèmes Intelligents (BDSI), FSDM – USMBA, Fès.
 
 Compétition Kaggle : [OTTO – Multi-Objective Recommender System](https://www.kaggle.com/competitions/otto-recommender-system)
@@ -96,7 +94,6 @@ Progression : **+0.071** de la V1 à la V3.
 .
 ├── README.md
 ├── otto_recommender.ipynb      # notebook complet avec les sorties
-├── requirements.txt
 └── images/
     ├── 01_exploration.png
     ├── 02_covisitation.png
